@@ -1,0 +1,21 @@
+[tool.poetry]
+name = "pamfilico-flask-cli-tools"
+version = "1.0.0"
+description = "Flask route analysis, usage reports, and comment management CLI tools"
+authors = ["Pamfilico"]
+readme = "README.md"
+packages = [{include = "pamfilico_flask_cli_tools", from = "src"}]
+
+[tool.poetry.dependencies]
+python = "^3.9"
+tomli = ">=2.0.0"
+
+[tool.poetry.scripts]
+flask_route_usage_report = "pamfilico_flask_cli_tools.flask_route_usage_report:main"
+add_usage_comments = "pamfilico_flask_cli_tools.add_usage_comments:main"
+remove_route_usage_comments = "pamfilico_flask_cli_tools.remove_route_usage_comments:main"
+update_route_usage_comments = "pamfilico_flask_cli_tools.update_route_usage_comments:main"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
